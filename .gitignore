@@ -1,0 +1,36 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Xcode user state
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+
+# Build output
+build/
+DerivedData/
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Swift Package Manager
+.build/
+Packages/
+Package.resolved
+
+# CocoaPods / Carthage, in case they are added later
+Pods/
+Carthage/Build/
+
+# App data and local exports
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.pdf
+*.csv
+
+# Local secrets / environment
+.env
+.env.*

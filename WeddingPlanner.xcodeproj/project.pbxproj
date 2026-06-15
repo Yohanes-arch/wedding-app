@@ -1,0 +1,392 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		10A000000000000000000101 /* WeddingPlannerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10B000000000000000000101 /* WeddingPlannerApp.swift */; };
+		10A000000000000000000102 /* WeddingModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10B000000000000000000102 /* WeddingModels.swift */; };
+		10A000000000000000000103 /* TemplateSeeder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10B000000000000000000103 /* TemplateSeeder.swift */; };
+		10A000000000000000000104 /* ReminderService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10B000000000000000000104 /* ReminderService.swift */; };
+		10A000000000000000000105 /* ReceiptStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10B000000000000000000105 /* ReceiptStore.swift */; };
+		10A000000000000000000106 /* ExportService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10B000000000000000000106 /* ExportService.swift */; };
+		10A000000000000000000107 /* AppFormatters.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10B000000000000000000107 /* AppFormatters.swift */; };
+		10A000000000000000000108 /* FinanceCalculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10B000000000000000000108 /* FinanceCalculator.swift */; };
+		10A000000000000000000109 /* AppRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10B000000000000000000109 /* AppRootView.swift */; };
+		10A000000000000000000110 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10B000000000000000000110 /* OnboardingView.swift */; };
+		10A000000000000000000111 /* SharedComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10B000000000000000000111 /* SharedComponents.swift */; };
+		10A000000000000000000112 /* QuickAddForms.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10B000000000000000000112 /* QuickAddForms.swift */; };
+		10A000000000000000000113 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10B000000000000000000113 /* HomeView.swift */; };
+		10A000000000000000000114 /* BudgetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10B000000000000000000114 /* BudgetView.swift */; };
+		10A000000000000000000115 /* ChecklistView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10B000000000000000000115 /* ChecklistView.swift */; };
+		10A000000000000000000116 /* VendorsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10B000000000000000000116 /* VendorsView.swift */; };
+		10A000000000000000000117 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 10B000000000000000000117 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		10B000000000000000000001 /* WeddingPlanner.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WeddingPlanner.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		10B000000000000000000101 /* WeddingPlannerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeddingPlannerApp.swift; sourceTree = "<group>"; };
+		10B000000000000000000102 /* WeddingModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models/WeddingModels.swift; sourceTree = "<group>"; };
+		10B000000000000000000103 /* TemplateSeeder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Services/TemplateSeeder.swift; sourceTree = "<group>"; };
+		10B000000000000000000104 /* ReminderService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Services/ReminderService.swift; sourceTree = "<group>"; };
+		10B000000000000000000105 /* ReceiptStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Services/ReceiptStore.swift; sourceTree = "<group>"; };
+		10B000000000000000000106 /* ExportService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Services/ExportService.swift; sourceTree = "<group>"; };
+		10B000000000000000000107 /* AppFormatters.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Utilities/AppFormatters.swift; sourceTree = "<group>"; };
+		10B000000000000000000108 /* FinanceCalculator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Utilities/FinanceCalculator.swift; sourceTree = "<group>"; };
+		10B000000000000000000109 /* AppRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/AppRootView.swift; sourceTree = "<group>"; };
+		10B000000000000000000110 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/OnboardingView.swift; sourceTree = "<group>"; };
+		10B000000000000000000111 /* SharedComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/SharedComponents.swift; sourceTree = "<group>"; };
+		10B000000000000000000112 /* QuickAddForms.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/QuickAddForms.swift; sourceTree = "<group>"; };
+		10B000000000000000000113 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/HomeView.swift; sourceTree = "<group>"; };
+		10B000000000000000000114 /* BudgetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/BudgetView.swift; sourceTree = "<group>"; };
+		10B000000000000000000115 /* ChecklistView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/ChecklistView.swift; sourceTree = "<group>"; };
+		10B000000000000000000116 /* VendorsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/VendorsView.swift; sourceTree = "<group>"; };
+		10B000000000000000000117 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		10C000000000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		10D000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				10D000000000000000000002 /* WeddingPlanner */,
+				10D000000000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		10D000000000000000000002 /* WeddingPlanner */ = {
+			isa = PBXGroup;
+			children = (
+				10B000000000000000000101 /* WeddingPlannerApp.swift */,
+				10B000000000000000000102 /* WeddingModels.swift */,
+				10B000000000000000000103 /* TemplateSeeder.swift */,
+				10B000000000000000000104 /* ReminderService.swift */,
+				10B000000000000000000105 /* ReceiptStore.swift */,
+				10B000000000000000000106 /* ExportService.swift */,
+				10B000000000000000000107 /* AppFormatters.swift */,
+				10B000000000000000000108 /* FinanceCalculator.swift */,
+				10B000000000000000000109 /* AppRootView.swift */,
+				10B000000000000000000110 /* OnboardingView.swift */,
+				10B000000000000000000111 /* SharedComponents.swift */,
+				10B000000000000000000112 /* QuickAddForms.swift */,
+				10B000000000000000000113 /* HomeView.swift */,
+				10B000000000000000000114 /* BudgetView.swift */,
+				10B000000000000000000115 /* ChecklistView.swift */,
+				10B000000000000000000116 /* VendorsView.swift */,
+				10B000000000000000000117 /* Assets.xcassets */,
+			);
+			path = WeddingPlanner;
+			sourceTree = "<group>";
+		};
+		10D000000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				10B000000000000000000001 /* WeddingPlanner.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		10E000000000000000000001 /* WeddingPlanner */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 10F000000000000000000003 /* Build configuration list for PBXNativeTarget "WeddingPlanner" */;
+			buildPhases = (
+				10C000000000000000000002 /* Sources */,
+				10C000000000000000000001 /* Frameworks */,
+				10C000000000000000000003 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = WeddingPlanner;
+			productName = WeddingPlanner;
+			productReference = 10B000000000000000000001 /* WeddingPlanner.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		10E000000000000000000000 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					10E000000000000000000001 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = 10F000000000000000000000 /* Build configuration list for PBXProject "WeddingPlanner" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 10D000000000000000000001;
+			productRefGroup = 10D000000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				10E000000000000000000001 /* WeddingPlanner */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		10C000000000000000000003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				10A000000000000000000117 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		10C000000000000000000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				10A000000000000000000101 /* WeddingPlannerApp.swift in Sources */,
+				10A000000000000000000102 /* WeddingModels.swift in Sources */,
+				10A000000000000000000103 /* TemplateSeeder.swift in Sources */,
+				10A000000000000000000104 /* ReminderService.swift in Sources */,
+				10A000000000000000000105 /* ReceiptStore.swift in Sources */,
+				10A000000000000000000106 /* ExportService.swift in Sources */,
+				10A000000000000000000107 /* AppFormatters.swift in Sources */,
+				10A000000000000000000108 /* FinanceCalculator.swift in Sources */,
+				10A000000000000000000109 /* AppRootView.swift in Sources */,
+				10A000000000000000000110 /* OnboardingView.swift in Sources */,
+				10A000000000000000000111 /* SharedComponents.swift in Sources */,
+				10A000000000000000000112 /* QuickAddForms.swift in Sources */,
+				10A000000000000000000113 /* HomeView.swift in Sources */,
+				10A000000000000000000114 /* BudgetView.swift in Sources */,
+				10A000000000000000000115 /* ChecklistView.swift in Sources */,
+				10A000000000000000000116 /* VendorsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		10F000000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		10F000000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		10F000000000000000000004 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Wedding Planner";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Attach receipt photos to wedding transactions.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yohanesfransiskosinaga.WeddingPlanner;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		10F000000000000000000005 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Wedding Planner";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Attach receipt photos to wedding transactions.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yohanesfransiskosinaga.WeddingPlanner;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		10F000000000000000000000 /* Build configuration list for PBXProject "WeddingPlanner" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				10F000000000000000000001 /* Debug */,
+				10F000000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		10F000000000000000000003 /* Build configuration list for PBXNativeTarget "WeddingPlanner" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				10F000000000000000000004 /* Debug */,
+				10F000000000000000000005 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 10E000000000000000000000 /* Project object */;
+}
