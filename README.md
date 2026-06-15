@@ -1,6 +1,6 @@
 # Wedding Planner
 
-A lightweight SwiftUI iOS app for wedding planning and expense tracking. The MVP is Indonesian-first and tailored for a 12 December 2026 wedding, with editable templates so it can be reused for other weddings later.
+A lightweight SwiftUI iOS app for wedding planning and expense tracking. The MVP is Indonesian-first, local-only, and built around editable planning templates so it can be reused for different weddings.
 
 ## Features
 
